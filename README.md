@@ -1,5 +1,6 @@
-# Face Detection Using Haar Cascades with OpenCV and Matplotlib
-
+### EXP-12 -PROJECT: Face Detection with Haar Cascades
+### NAME: DHIVYASHREE R
+### REGNO:212225040077
 ## Aim
 
 To write a Python program using OpenCV to perform the following image manipulations:
@@ -253,11 +254,18 @@ cv2.destroyAllWindows()
 
 ## Output
 
-1. Original image displayed successfully.
-2. Region of Interest (ROI) extracted and displayed.
-3. Face detected and highlighted using rectangular boxes.
-4. Eyes detected and highlighted using rectangular boxes.
-5. Real-time face detection performed successfully using the webcam with the label "Face Detected".
+# 1.original image
+<img width="273" height="434" alt="image" src="https://github.com/user-attachments/assets/65873f06-2fcd-4d02-bea7-efbf99624bac" />
+# 2.segmented ROI
+<img width="227" height="410" alt="image" src="https://github.com/user-attachments/assets/076836a6-c32a-4e1c-b19c-e99e6da176aa" />
+# 3. origimal handwritten 
+<img width="457" height="410" alt="image" src="https://github.com/user-attachments/assets/93df587e-f33e-4f4d-bb64-63fd740e5b85" />
+# 4.canny edge detection 
+<img width="457" height="410" alt="image" src="https://github.com/user-attachments/assets/af19e132-e49b-45c4-a804-a8d309a34f85" />
+# 5. handwritting detection 
+<img width="457" height="410" alt="image" src="https://github.com/user-attachments/assets/f5a44272-3444-4fcf-885c-369c4712fbf3" />
+# 6.object detection with mobilenet SSD
+<img width="336" height="410" alt="image" src="https://github.com/user-attachments/assets/008c4035-8ca4-43a1-8dbb-5b387942daba" />
 
 ## Result
 
